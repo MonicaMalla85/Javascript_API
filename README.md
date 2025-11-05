@@ -11,7 +11,7 @@
 |------|------------|----------|      
 | Html | Markup     | 5        |
 | Css  | Style      | 4        | 
-| Js   | Javascript | 8        |
+| Js   | Logic      | s7       |
 
 👨‍💻
 ```bash
